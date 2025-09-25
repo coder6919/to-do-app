@@ -1,0 +1,34 @@
+/* Apply the Poppins font to the whole page */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Style for the native date picker icon */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(0.8);
+    cursor: pointer;
+}
+
+/* Style for completed task text */
+.task-item.completed span.task-text {
+    text-decoration: line-through;
+    color: #5eead4; /* A teal color from Tailwind's palette */
+    opacity: 0.6;
+}
+
+/* Keyframe animation for new tasks */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Apply the animation to task items */
+.task-item {
+    animation: slideIn 0.3s ease-out;
+}

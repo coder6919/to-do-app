@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-900 text-slate-100 flex items-center justify-center min-h-screen">
+
+    <div class="max-w-xl w-full bg-slate-800 p-8 rounded-2xl shadow-lg transform transition-all duration-300">
+        <div class="flex items-center justify-between mb-6">
+             <h1 class="text-3xl font-bold text-teal-400">My Tasks ✅</h1>
+             <p id="current-date" class="text-lg text-slate-400 font-semibold"></p>
+        </div>
+
+        <form id="task-form" class="flex items-center gap-4 mb-6">
+            <input 
+                type="text" 
+                id="task-input"
+                placeholder="Add a new task..."
+                class="flex-grow p-3 bg-slate-700 rounded-lg border-2 border-slate-600 focus:outline-none focus:border-teal-500 transition"
+                autocomplete="off"
+            />
+            <input 
+                type="date" 
+                id="task-due-date" 
+                class="p-3 bg-slate-700 rounded-lg border-2 border-slate-600 focus:outline-none focus:border-teal-500 transition text-slate-400"
+            />
+            <button 
+                type="submit"
+                class="bg-teal-500 text-white p-3 rounded-lg hover:bg-teal-600 transition shrink-0"
+            >
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+                </svg>
+            </button>
+        </form>
+
+        <ul id="task-list" class="space-y-3">
+            </ul>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
